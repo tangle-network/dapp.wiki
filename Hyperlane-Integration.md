@@ -64,47 +64,46 @@ rpcUrls:
 
 ## 🌐 Tangle Testnet
 
-> **⚠️ Note:** The core contracts on the Tangle Testnet were deployed by the dApp team. We might need to deploy them again, as some contracts are missing on the Tangle Testnet, unlike on the mainnet (which was deployed by the Hyperlane team). Also, the contracts listed below have not yet been added to the Hyperlane registry. The PR to add them to the registry is [here](https://github.com/hyperlane-xyz/hyperlane-registry/pull/192).
+> **⚠️ Note:** The core contracts on the Tangle Testnet were deployed by the dApp team. We might need to deploy them again, as some contracts are missing on the Tangle Testnet, unlike on the mainnet (which was deployed by the Hyperlane team). Also, the contracts listed below have not yet been added to the Hyperlane registry.
 
 ```yaml
 blockExplorers:
-  - apiUrl: https://testnet-explorer.tangle.tools/api
-    family: blockscout
-    name: Tangle Test Network Explorer
-    url: https://testnet-explorer.tangle.tools/
+ - apiUrl: https://testnet-explorer.tangle.tools/api
+   family: blockscout
+   name: Tangle Testnet Explorer
+   url: https://testnet-explorer.tangle.tools/
 blocks:
-  confirmations: 1
-  estimateBlockTime: 6
-  reorgPeriod: 0
+   confirmations: 1
+   estimateBlockTime: 6
+   reorgPeriod: 0
 chainId: 3799
-deployer:
-  name: Abacus Works
-  url: https://www.hyperlane.xyz
-displayName: Tangle Testnet
-domainId: 3799
-isTestnet: true
-name: tangletestnet
-nativeToken:
-  decimals: 18
-  name: Tangle Network Token
-  symbol: tTNT
-protocol: ethereum
-rpcUrls:
-  - http: https://testnet-rpc.tangle.tools
+   displayName: Tangletestnet
+   domainId: 3799
+   isTestnet: true
+   name: tangletestnet
+   nativeToken:
+     decimals: 18
+     name: Tangle Testnet Token
+     symbol: tTNT
+   protocol: ethereum
+   rpcUrls:
+     - http: https://testnet-rpc.tangle.tools
 ```
 
 ### ⚒️ Core Deployment Addresses
 
-* domainRoutingIsmFactory: `0xfC832b345f970Ae12A41491DF87407CAa10b6524`
-* interchainAccountIsm: `0xd3966C40F5553a19832A363E6fEE5E654C241f07`
-* interchainAccountRouter: `0x31196df48eb78756C4036aA6b81e8F42b0301fAe`
-* mailbox: `0x87100b0E64B3baBD43F3FCB26A6edc4395e2D9df`
-* proxyAdmin: `0xF19B75ea28F0f97d3bd267d35F2a8D30A667967C`
-* staticAggregationHookFactory: `0xad4565a58B4cCfEeE1A2B3cA237Ceee79dEFA8BA`
-* staticAggregationIsmFactory: `0xCfC920E53DBFbe55F10B3C7577cc98A903a63D0e`
-* staticMerkleRootMultisigIsmFactory: `0xF1BD7FC559512D3fB19180Bfdd16D92C86A004Ee`
-* staticMessageIdMultisigIsmFactory: `0x45D3262cA71E31Ff18832Ab8DdA984F995CbD91d`
-* testRecipient: `0xE73cdFFcE97AD56723dbA6145a3cC0Dd3aeF112f`
-* validatorAnnounce: `0x6D35A0f235aa0fBf0163C8b5171eF6E55843849b`
+- staticMerkleRootMultisigIsmFactory: `0x5ee940e1EbF35Bf27FE8Bef060025317AF716A06`
+- staticMessageIdMultisigIsmFactory: `0x2723aF1bfAC15B470F800622A64Cb57e19e3337c`
+- staticAggregationIsmFactory: `0x0730bc432ae28CEa48BB110E7574668CCd52eafE`
+- staticAggregationHookFactory: `0x9C859d277fB3EAe7A968e2f51bffFc47A617d760`
+- domainRoutingIsmFactory: `0x0Bc052F32d5A547b4927E150c838cDDf727754e9`
+- staticMerkleRootWeightedMultisigIsmFactory: `0x1b6404b8FeEB3B1d2730A44Fb07ca9EA222aD4fB`
+- staticMessageIdWeightedMultisigIsmFactory: `0xA2161da1Ed96B6e1381ce2148415Fcd9bAcA2de4`
+- proxyAdmin: `0x4d86b648599D2eDb489b01202B358270adA9Cd7C`
+- mailbox: `0x4FB98bF4E45Fd5e25343cAb6fF6d86667F7c4F68`
+- interchainAccountRouter: `0x3B63421cc0C1b73679b29692d99719bFd01eAF2f`
+- interchainAccountIsm: `0x2ED1e5B81476a38b7589196e3f79F030B6a7AAd5`
+- validatorAnnounce: `0xA3671516779b0c16196F8599335614190b31633f`
+- testRecipient: `0x3d148422858636e60D7195E1a9D5a1773b561b28`
 
 🔗 [Tangle Testnet (Hyperlane Registry)](https://github.com/hyperlane-xyz/hyperlane-registry/tree/main/chains/tangletestnet)
