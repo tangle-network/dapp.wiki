@@ -107,3 +107,23 @@ chainId: 3799
 - testRecipient: `0x3d148422858636e60D7195E1a9D5a1773b561b28`
 
 🔗 [Tangle Testnet (Hyperlane Registry)](https://github.com/hyperlane-xyz/hyperlane-registry/tree/main/chains/tangletestnet)
+
+### Core Config
+
+```yaml
+owner: "0x009928463436d9CFf320d4E9E0D36376c71C1C1E"
+defaultIsm:
+  address: "0x2DA68eE0f92d1CbF39Ab00EaDD0A30578872b720"
+  relayer: "0x009928463436d9CFf320d4E9E0D36376c71C1C1E"
+  type: trustedRelayerIsm
+defaultHook:
+  address: "0x915e9cFB4E78B05747159a4181b3E14bF6C0Db08"
+  type: merkleTreeHook
+requiredHook:
+  owner: "0x009928463436d9CFf320d4E9E0D36376c71C1C1E"
+  address: "0xB73B4770a9d8E4a4679446EbE0c8ABa584FdD764"
+  type: protocolFee
+  maxProtocolFee: "100000000000000000"
+  protocolFee: "0"
+  beneficiary: "0x009928463436d9CFf320d4E9E0D36376c71C1C1E"
+```
