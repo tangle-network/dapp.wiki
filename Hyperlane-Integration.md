@@ -108,7 +108,7 @@ chainId: 3799
 
 🔗 [Tangle Testnet (Hyperlane Registry)](https://github.com/hyperlane-xyz/hyperlane-registry/tree/main/chains/tangletestnet)
 
-### Core Config
+### ⚙️ Core Config
 
 ```yaml
 owner: "0x009928463436d9CFf320d4E9E0D36376c71C1C1E"
@@ -126,4 +126,29 @@ requiredHook:
   maxProtocolFee: "100000000000000000"
   protocolFee: "0"
   beneficiary: "0x009928463436d9CFf320d4E9E0D36376c71C1C1E"
+```
+
+### 🛣️ Warp Routes
+
+#### Holesky - Tangle
+
+```yaml
+
+- addressOrDenom: "0x3d148422858636e60D7195E1a9D5a1773b561b28"
+  chainName: holesky
+  collateralAddressOrDenom: "0x94373a4919B3240D86eA41593D5eBa789FEF3848"
+  connections:
+    - token: ethereum|tangletestnet|0xaF6b41C31A3bc1569ab7Ea0629F238bcbfEDB36F
+  decimals: 18
+  name: Wrapped Ether
+  standard: EvmHypCollateral
+  symbol: WETH
+- addressOrDenom: "0xaF6b41C31A3bc1569ab7Ea0629F238bcbfEDB36F"
+  chainName: tangletestnet
+  connections:
+    - token: ethereum|holesky|0x3d148422858636e60D7195E1a9D5a1773b561b28
+  decimals: 18
+  name: Wrapped Ether
+  standard: EvmHypSynthetic
+  symbol: WETH
 ```
