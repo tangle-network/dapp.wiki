@@ -1,5 +1,3 @@
-# Deploy a Warp Route on Tangle Testnet
-
 This walkthrough explains how to deploy a Warp route on Tangle using the [Hyperlane CLI](https://docs.hyperlane.xyz/docs/guides/deploy-warp-route#2-deployment).
 
 Official Hyperlane documentation:
