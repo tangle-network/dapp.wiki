@@ -1,1 +1,1 @@
-Welcome to the webb-dapp wiki!
+Take a look at our docs site for the latest information: https://docs.tangle.tools/
